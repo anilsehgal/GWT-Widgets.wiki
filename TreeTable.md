@@ -1,4 +1,3 @@
-This repository is created to provide some essential GWT custom widgets free of cost.
 TreeTable:
 CellTable with Hierarchical display in the first column and the capability to expand and collapse based on a GWT async callback.
 ![TreeTable_1.png](https://github.com/anilsehgal/GWT-Widgets/blob/master/images/TreeTable_1.png)
