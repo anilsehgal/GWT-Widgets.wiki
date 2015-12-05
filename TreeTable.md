@@ -13,3 +13,4 @@ Features Planned:
 2. Allow user to provide selection model
 3. Expose inline editing for custom cells
 4. Expose sorting or header class for column
+5. Make this into a maven project (need based)
