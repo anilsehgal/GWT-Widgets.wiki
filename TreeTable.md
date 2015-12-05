@@ -20,3 +20,4 @@ Features Planned:
 
 5. Make this into a maven project (need based)
 
+6. Make tree icons configurable
